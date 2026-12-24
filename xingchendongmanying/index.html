@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星辰动漫影院_动漫在线观看_高清动画电影平台</title>
+<meta name="description" content="星辰动漫影院是专注动漫观看的在线平台，汇聚热门番剧、动画电影与国创佳作，提供高清流畅的动漫在线观看体验。">
+<meta name="keywords" content="星辰动漫影院,动漫在线观看,动画电影,番剧,国创动画">
+<meta name="author" content="星辰动漫影院">
+<link rel="canonical" href="https://www.xingchen-dm.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星辰动漫影院",
+  "url": "https://www.xingchen-dm.com/",
+  "description": "星辰动漫影院是专注动漫观看的在线平台，汇聚热门番剧、动画电影与国创佳作。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingchen-dm.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#3b2f8f;
+  --main-2:#5a4fd6;
+  --accent:#ff6b3d;
+  --accent-2:#ffb347;
+  --bg:#f5f6fb;
+  --surface:#ffffff;
+  --ink:#1e2233;
+  --ink-2:#4b526b;
+  --line:#e2e5f0;
+  --ok:#12a15a;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(35,30,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--main);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(140deg,var(--main),var(--main-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(59,47,143,.32);
+}
+.nav{margin-left:auto;display:flex;gap:.3rem;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#ecebff;color:var(--main)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .65rem;font-size:1.1rem;color:var(--main);
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#f0f1f9;border:1px solid var(--line);border-radius:12px;padding:.35rem .6rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--main);color:#fff;border-radius:8px;padding:.28rem .6rem;font-size:.82rem;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--main-2)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 12% -10%, rgba(255,107,61,.55), transparent 62%),
+    radial-gradient(760px 420px at 88% 8%, rgba(90,79,214,.75), transparent 60%),
+    linear-gradient(160deg,#241d5c 0%,#3b2f8f 48%,#1a1740 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.2rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.55;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.83rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:rgba(255,255,255,.84);font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  border:none;border-radius:12px;padding:.75rem 1.4rem;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,107,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,107,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.72)}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(10,8,40,.5);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(1.5deg);
+}
+.hero-art img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--main-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:0 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 16px rgba(59,47,143,.28)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 3px 12px rgba(35,30,90,.06);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cdc8f5}
+.card-media{position:relative;overflow:hidden;background:#e8e9f4}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,34,51,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#7a8199;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .5rem;font-size:.82rem;color:var(--ink-2);transition:all .18s;
+  display:flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--main-2);color:var(--main);background:#f4f3ff}
+.mini-btn.liked{background:#fff1ea;border-color:#ffc4ac;color:var(--accent);font-weight:700}
+.mini-btn.faved{background:#eefcf4;border-color:#a8e6c4;color:var(--ok);font-weight:700}
+.empty-tip{grid-column:1/-1;padding:2.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature strip */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:linear-gradient(180deg,#fff,#fbfbff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;position:relative;overflow:hidden;
+}
+.feature .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--main),var(--main-2));color:#fff;font-size:1.15rem;
+  margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* news list */
+.news-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--main-2);
+  border-radius:12px;padding:1.1rem 1.2rem;transition:border-left-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.news-item h3{margin:.35rem 0 .5rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:56rem;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q span:last-child{color:var(--main-2);transition:transform .25s;font-weight:700}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#2b2462,#4a3fb0 60%,#6b56e0);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 50px rgba(43,36,98,.32);
+}
+.cta-band h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.82);font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:11rem;border:none;border-radius:12px;padding:.75rem 1rem;font-size:.92rem;outline:none;
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(255,179,71,.55)}
+
+/* footer */
+.site-footer{background:#17153a;color:#c9c7e6;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.footer-grid h4{margin:0 0 .8rem;font-size:.95rem;color:#fff}
+.footer-grid p,.footer-grid li{font-size:.86rem;color:#a9a6cd}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.footer-grid a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8e8bbd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* fab top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  border:none;background:var(--main);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(59,47,143,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--main-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1e2233;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* focus */
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid rgba(255,179,71,.85);outline-offset:2px;border-radius:8px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-art{transform:none;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw .9rem;gap:.2rem;
+    box-shadow:0 14px 30px rgba(35,30,90,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .5rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-top:.6rem}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(100%,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .hero h1{font-size:1.65rem}
+  .btn{width:100%;text-align:center}
+  .hero-cta{flex-direction:column}
+  .search-box{flex-wrap:wrap}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星辰动漫影院首页">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>星辰动漫影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#works">热播作品</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">动漫资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索作品、番剧或类型" aria-label="搜索作品">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">✦ 星辰动漫影院 · 动漫在线观看</span>
+        <h1>星辰动漫影院，让每一部<em>动画电影</em>与番剧都清晰闪亮</h1>
+        <p>星辰动漫影院聚焦动漫在线观看与动画电影播放，收录热门番剧、国创动画、剧场版与经典合集。我们以稳定的高清画质、流畅的播放体验和细致的分类检索，陪你追完每一段热血与温柔的故事。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览热播作品</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>收录番剧与电影</span></div>
+          <div><strong>68</strong><span>分类标签体系</span></div>
+          <div><strong>1080P</strong><span>高清画质标准</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="星辰动漫影院首页展示的动漫星空主题插画，呈现城市夜景与星光">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured Works</span>
+        <h2>星辰动漫影院热播动漫作品</h2>
+        <p>下面这些作品来自星辰动漫影院编辑团队的本周推荐，涵盖动画电影、连载番剧与国创动画。你可以按类型筛选，也可以使用顶部搜索框快速定位想看的动漫。点击「喜欢」或「收藏」即可留下你的观看印记。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-type="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-type="番剧" role="tab" aria-selected="false">连载番剧</button>
+        <button class="chip" data-type="电影" role="tab" aria-selected="false">动画电影</button>
+        <button class="chip" data-type="国创" role="tab" aria-selected="false">国创动画</button>
+        <button class="chip" data-type="剧场版" role="tab" aria-selected="false">剧场版</button>
+      </div>
+
+      <div class="grid" id="worksGrid">
+
+        <article class="card" data-type="番剧" data-title="星轨少年行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=70" alt="连载番剧《星轨少年行》封面，少年仰望银河的画面">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨少年行</h3>
+            <p>少年团在星际航线中寻找失落坐标，二十八集的冒险与成长，节奏明快，适合全家一起在星辰动漫影院观看。</p>
+            <div class="card-meta"><span>连载番剧</span><span>更新至 24 集</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">1.2万</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="银河尽头的心跳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="动画电影《银河尽头的心跳》剧照，描绘宇宙深处发光的星球">
+            <span class="badge">动画电影</span>
+          </div>
+          <div class="card-body">
+            <h3>银河尽头的心跳</h3>
+            <p>一部安静又热烈的动画电影，讲述两位宇航员在漫长航程中的相互守望，画面质感与配乐均达到影院级标准。</p>
+            <div class="card-meta"><span>动画电影</span><span>片长 112 分钟</span><span>4K修复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">8621</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="国创" data-title="山海新纪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="国创动画《山海新纪》画面，云海之上的东方神兽剪影">
+            <span class="badge hot">国创</span>
+          </div>
+          <div class="card-body">
+            <h3>山海新纪</h3>
+            <p>以东方神话为底色的国创动画，讲述少年与异兽伙伴共同守护山川的故事，美术风格独树一帜，值得反复回看。</p>
+            <div class="card-meta"><span>国创动画</span><span>更新至 16 集</span><span>国粤双语</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">1.5万</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧场版" data-title="夏日浮空剧场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=700&q=70" alt="剧场版《夏日浮空剧场》海报，晴朗天空下的漂浮热气球">
+            <span class="badge">剧场版</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日浮空剧场</h3>
+            <p>夏天、祭典与一场热气球之旅，这部剧场版用细腻的分镜记录少年的约定，是星辰动漫影院暑期推荐清单的常客。</p>
+            <div class="card-meta"><span>剧场版</span><span>片长 96 分钟</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">6430</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="番剧" data-title="时钟塔的守夜人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="连载番剧《时钟塔的守夜人》画面，夜色中的古老钟楼">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>时钟塔的守夜人</h3>
+            <p>悬疑向连载番剧，每一集围绕一座钟楼展开线索推理，适合喜欢细密伏笔与谜题解构的观众在星辰动漫影院逐集追看。</p>
+            <div class="card-meta"><span>连载番剧</span><span>更新至 12 集</span><span>每集 24 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">9187</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="国创" data-title="纸飞机与雷达站">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="国创动画《纸飞机与雷达站》画面，远山与清晨薄雾">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机与雷达站</h3>
+            <p>治愈系国创短片合集，以小镇日常为线索，讲述普通人之间微小而坚定的善意，适合晚间放松时在动画电影频道中观看。</p>
+            <div class="card-meta"><span>国创动画</span><span>共 8 话</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">5033</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="雨中赛博">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=70" alt="动画电影《雨中赛博》画面，雨夜霓虹下的未来都市">
+            <span class="badge">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>雨中赛博</h3>
+            <p>硬核科幻动画电影，围绕记忆与身份的命题展开讨论，画面以雨夜霓虹为主调，是星辰动漫影院科幻专题的代表作。</p>
+            <div class="card-meta"><span>动画电影</span><span>片长 124 分钟</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">1.1万</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧场版" data-title="星海合唱团">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="剧场版《星海合唱团》画面，星空下的山脊与银河">
+            <span class="badge">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>星海合唱团</h3>
+            <p>以校园合唱团为主线的剧场版动画，配乐与声优表现亮眼，是动漫在线观看榜单中长期占据前列的音乐向作品。</p>
+            <div class="card-meta"><span>剧场版</span><span>片长 108 分钟</span><span>杜比音效</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">7742</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的作品，试试更换关键词，或点击「全部」查看星辰动漫影院的完整片单。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Us</span>
+        <h2>为什么观众选择星辰动漫影院</h2>
+        <p>在星辰动漫影院，动漫不只是一段视频，而是一整套围绕观看体验设计的细节。从画质、字幕、播放流畅度到内容分类，我们持续打磨每一个环节。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>稳定流畅的播放体验</h3>
+          <p>星辰动漫影院采用自适应码率技术，弱网环境自动切换清晰度，追番时不卡顿、不黑屏，进度条拖动后仍能快速定位，让动漫在线观看更省心。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>清晰画质与多音轨</h3>
+          <p>动画电影与国创动画普遍提供高清片源，热门作品支持原声与配音音轨切换，字幕样式可自行调整字号与位置，深夜观看也不刺眼。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>细致的标签与检索</h3>
+          <p>平台为每部作品建立剧情、风格、年代、节奏等多维标签，检索时既能精确匹配，也能按「治愈」「悬疑」「科幻」等气质发现新的番剧。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>收藏与观看记录同步</h3>
+          <p>登录后即可同步收藏夹与观看进度，换设备继续追看同一部连载番剧，看到第几集、哪一分钟都记录得清清楚楚，不必重新翻找。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☺</div>
+          <h3>儿童与家长共看模式</h3>
+          <p>为亲子家庭提供分级提示与柔和的片单推荐，动画电影频道中的合家欢作品会标注适龄区间，帮助家长快速完成内容挑选。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>社区化的作品讨论</h3>
+          <p>每部作品下方都有讨论区，观众可以就剧情伏笔、角色设定与配乐展开交流，星辰动漫影院的编辑也会定期整理高质量的观后评论。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Anime News</span>
+        <h2>星辰动漫影院动漫资讯速递</h2>
+        <p>这里是围绕动画电影、连载番剧与国创动画的最新动态，包含上线提醒、制作资讯与片单更新，帮助你在第一时间掌握动漫在线观看的节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>冬季番剧排期公布，星辰动漫影院同步更新</h3>
+          <p>十二月的连载番剧排期正式确定，包含六部全新奇幻题材与三部续作。星辰动漫影院将在首播后一小时内上线高清片源，并在首页热播位置做重点推荐。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>动画电影专题月：修复版经典集中上线</h3>
+          <p>本月动画电影频道新增十二部修复版经典作品，画面噪点与色彩均做了逐帧处理，配乐重新混录。观众可在星辰动漫影院按年代顺序回顾这一批作品。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-21">2026年11月21日</time>
+          <h3>国创动画扶持计划开放投稿</h3>
+          <p>面向原创团队的国创动画扶持计划启动征集，优秀短篇将在星辰动漫影院专题页获得长期展示位，并进入平台年度片单评审，欢迎创作者参与。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-14">2026年11月14日</time>
+          <h3>播放器升级：字幕与音轨设置更自由</h3>
+          <p>新版播放器支持字幕字号、描边与背景透明度调节，并新增音轨快速切换面板。星辰动漫影院的技术团队同时优化了拖动加载速度，追番体验更连贯。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>年度口碑榜发布，十部作品获编辑推荐</h3>
+          <p>结合播放完成率与观众讨论热度，星辰动漫影院整理出年度口碑榜。榜单覆盖动画电影、连载番剧与国创动画三大类，每部作品都附有编辑短评。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <h3>移动端体验改进：页面加载更快更轻</h3>
+          <p>移动端页面压缩了首屏资源体积，图片按屏幕宽度自适应加载，弱网下也能快速进入播放页。手机端的动漫在线观看体验得到明显提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 style="text-align:center">关于星辰动漫影院的常见问题</h2>
+        <p style="text-align:center">整理观众最常问到的几个问题，涵盖观看、收藏、画质与账号同步等方面。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>星辰动漫影院支持哪些设备观看动漫？</span><span>＋</span></button>
+          <div class="faq-a"><p>支持手机、平板、电脑与智能电视浏览器访问。页面采用响应式布局，会自动适配屏幕尺寸，视频播放器也会根据设备性能选择合适清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>收藏的番剧和动画电影会保存在哪里？</span><span>＋</span></button>
+          <div class="faq-a"><p>登入账号后，收藏夹与观看记录会同步到云端，更换设备重新访问即可继续追看。未登录状态下，收藏仅保存在当前浏览器本地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>为什么有些作品画质选项较少？</span><span>＋</span></button>
+          <div class="faq-a"><p>画质选项取决于片源本身。较早期的经典动画电影以修复版为主，清晰度选择相对有限；近期上线的番剧与国创动画通常提供多档清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>如何反馈播放卡顿或字幕问题？</span><span>＋</span></button>
+          <div class="faq-a"><p>可在播放页的反馈入口提交，注明作品名称、集数与时间点。技术团队会在一个工作日内核查片源与字幕文件，并跟进修复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>平台会定期更新动漫片单吗？</span><span>＋</span></button>
+          <div class="faq-a"><p>每周更新一次热播推荐位，每月整理一次专题片单。动画电影、连载番剧与国创动画三条内容线保持独立更新节奏，推荐订阅资讯栏目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅星辰动漫影院片单提醒</h2>
+          <p>留下你的邮箱，我们会在新番首播、动画电影上线与专题片单更新时发送提醒。你的信息仅用于内容推送，随时可退订，也可以直接关注我们的资讯栏目自行查看。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱，如 name@mail.com" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星辰动漫影院</h4>
+        <p>专注动漫在线观看与动画电影播放的内容平台，持续收录连载番剧、国创动画与剧场版作品，提供高清流畅的观看体验与细致的分类检索。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">热播作品</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#works">连载番剧</a></li>
+          <li><a href="#works">动画电影</a></li>
+          <li><a href="#works">国创动画</a></li>
+          <li><a href="#works">剧场版专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>内容合作：hi@xingchen-dm.com</li>
+          <li>版权反馈：legal@xingchen-dm.com</li>
+          <li>服务时间：9:00 - 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星辰动漫影院 · 保留所有权利</span>
+      <span>关键词：星辰动漫影院 动漫在线观看 动画电影</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentType = 'all';
+  var searchQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentType === 'all') || (card.dataset.type === currentType);
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var q = searchQuery.trim().toLowerCase();
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    currentType = btn.dataset.type;
+    applyFilter();
+  });
+
+  // 搜索前端过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    searchQuery = searchInput.value;
+    applyFilter();
+    if(searchQuery.trim()){
+      toast('已筛选包含「' + searchQuery.trim() + '」的作品');
+    }else{
+      toast('已显示全部作品');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    searchQuery = searchInput.value;
+    applyFilter();
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var raw = numEl.textContent.trim();
+      var base = parseFloat(raw);
+      var unit = raw.indexOf('万') > -1 ? '万' : '';
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        base = unit ? (base - 0.1) : (base - 1);
+        numEl.textContent = formatNum(base, unit);
+        toast('已取消喜欢');
+      }else{
+        btn.classList.add('liked');
+        base = unit ? (base + 0.1) : (base + 1);
+        numEl.textContent = formatNum(base, unit) ;
+        toast('已喜欢这部作品');
+      }
+    });
+  });
+
+  function formatNum(v, unit){
+    if(unit === '万'){
+      var s = v.toFixed(1);
+      s = s.replace(/\.0$/,'');
+      return s + '万';
+    }
+    return String(Math.round(v));
+  }
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.innerHTML = '☆ 收藏';
+        toast('已移出收藏夹');
+      }else{
+        btn.classList.add('faved');
+        btn.innerHTML = '★ 已收藏';
+        toast('已加入收藏，可在收藏夹中查看');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){ it.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      toast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    toast('订阅成功，片单提醒将发送至 ' + val);
+    subForm.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
