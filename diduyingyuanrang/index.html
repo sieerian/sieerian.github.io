@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝都影院_北京激光IMAX观影_帝都影院影厅排片</title>
+<meta name="description" content="帝都影院是北京多厅影城品牌，提供激光IMAX、杜比全景声、巨幕厅观影，实时排片、会员购票、观影指南与影迷活动信息。">
+<meta name="keywords" content="帝都影院,北京影院,激光IMAX,杜比全景声,影城排片">
+<link rel="canonical" href="https://www.didu-cinema.example/">
+<meta name="theme-color" content="#1b1f3b">
+<meta property="og:title" content="帝都影院_北京激光IMAX观影_帝都影院影厅排片">
+<meta property="og:description" content="帝都影院是北京多厅影城品牌，提供激光IMAX、杜比全景声、巨幕厅观影，实时排片、会员购票与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1b1f3b;
+  --ink-2:#2c3358;
+  --gold:#c9a227;
+  --gold-soft:#e6c66a;
+  --accent:#3f6fd8;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4f0;
+  --muted:#5a6180;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,31,59,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,31,59,.96);
+  color:#fff;
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--gold),#f2dd9a);
+  display:grid;place-items:center;color:var(--ink);font-size:.9rem;font-weight:900;
+}
+.logo span small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.16em;color:var(--gold-soft);text-transform:uppercase}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:#e8ebf7;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(201,162,39,.22);color:var(--gold-soft)}
+.nav .cta{
+  background:linear-gradient(135deg,var(--gold),#e2c159);color:var(--ink);font-weight:700;
+  margin-left:.4rem;
+}
+.nav .cta:hover{background:#f0d378;color:var(--ink)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 12% -10%,rgba(63,111,216,.55),transparent 60%),
+    radial-gradient(900px 420px at 92% 10%,rgba(201,162,39,.35),transparent 62%),
+    linear-gradient(160deg,#141733,#1b1f3b 55%,#242a52);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='%23ffffff' fill-opacity='0.055'%3E%3Ccircle cx='4' cy='4' r='1.6'/%3E%3Ccircle cx='34' cy='30' r='1.6'/%3E%3Ccircle cx='20' cy='52' r='1.6'/%3E%3Ccircle cx='50' cy='14' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--gold-soft);
+  border:1px solid rgba(201,162,39,.5);border-radius:999px;padding:.25rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.01em;margin-bottom:.7em}
+.hero h1 em{font-style:normal;color:var(--gold-soft)}
+.hero p.lead{color:#cfd6ee;font-size:clamp(.98rem,1.4vw,1.1rem);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#e8c96a);color:var(--ink);box-shadow:0 10px 24px rgba(201,162,39,.32)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:.8rem .5rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--gold-soft)}
+.hero-stats span{font-size:.76rem;color:#c6cde8}
+.hero-visual{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* Highlights */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);border-color:rgba(201,162,39,.55);box-shadow:0 16px 38px rgba(27,31,59,.16)}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,rgba(63,111,216,.16),rgba(201,162,39,.2));color:var(--ink);font-weight:800;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+
+/* Schedule */
+.schedule{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;flex:1 1 240px;max-width:340px;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem;background:#f7f9ff;
+}
+.search-box input{
+  border:0;background:transparent;flex:1;font-size:.92rem;color:var(--ink);padding:.35rem 0;font-family:inherit;
+}
+.search-box input:focus{outline:none}
+.search-box .s-btn{
+  border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:.82rem;padding:.4rem .9rem;cursor:pointer;
+}
+.film-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.film{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.film:hover{transform:translateY(-3px);border-color:rgba(63,111,216,.45);box-shadow:var(--shadow)}
+.film img{width:104px;flex:0 0 104px;aspect-ratio:2/3;border-radius:10px;object-fit:cover}
+.film .meta{flex:1;min-width:0}
+.film h3{font-size:1.05rem;margin-bottom:.25rem}
+.film .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.5rem}
+.tag{font-size:.72rem;padding:.12rem .55rem;border-radius:6px;background:rgba(63,111,216,.1);color:var(--accent);font-weight:600}
+.tag.gold{background:rgba(201,162,39,.16);color:#8a6d13}
+.film .times{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.film .times span{font-size:.78rem;background:#f1f4fc;border:1px solid var(--line);border-radius:8px;padding:.15rem .5rem;color:var(--muted)}
+.film p{font-size:.86rem;color:var(--muted);margin:0 0 .3rem}
+.empty-hint{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#f7f9ff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Hall showcase */
+.halls{background:linear-gradient(180deg,#eef1fa,#f4f6fb)}
+.hall-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.hall{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.hall:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(27,31,59,.18)}
+.hall img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hall .body{padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.hall h3{margin:0}
+.hall p{font-size:.9rem;color:var(--muted);margin:0}
+.hall .fav{
+  align-self:flex-start;margin-top:auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.hall .fav:hover{border-color:var(--gold);color:#8a6d13}
+.hall .fav.active{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+
+/* Guide / accordion */
+.guide{background:#fff}
+.acc{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:.8rem;background:#fff}
+.acc button{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  transition:background .18s;
+}
+.acc button:hover{background:#f5f8ff}
+.acc button .arrow{color:var(--gold);font-size:1.1rem;transition:transform .22s}
+.acc.open button .arrow{transform:rotate(45deg)}
+.acc .panel{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.acc .panel p{padding:0 1.2rem 1.1rem;margin:0}
+.acc.open .panel{max-height:320px}
+
+/* Member / CTA */
+.member{
+  background:linear-gradient(135deg,#1b1f3b,#2c3358 60%,#3a3f70);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 50px rgba(27,31,59,.3);
+  margin-bottom:2rem;
+}
+.member h2{color:#fff}
+.member p{color:#cfd6ee;margin-bottom:1.2rem}
+.member .likes{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.like-btn{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);color:#fff;
+  border-radius:999px;padding:.6rem 1.2rem;font-size:.92rem;cursor:pointer;display:inline-flex;gap:.45rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover{background:rgba(201,162,39,.28);border-color:var(--gold)}
+.like-btn.liked{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.copy-btn{
+  background:transparent;border:1px dashed rgba(255,255,255,.45);color:#e8ebf7;border-radius:999px;
+  padding:.6rem 1.2rem;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.copy-btn:hover{border-color:var(--gold);color:var(--gold-soft)}
+.member-visual img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;border:1px solid rgba(255,255,255,.2)}
+
+/* Footer */
+.site-footer{background:#141733;color:#c3cae4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.05em;margin-bottom:.8rem}
+.site-footer a:hover{color:var(--gold-soft)}
+.footer-list{list-style:none;padding:0;margin:0}
+.footer-list li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#8d96b8;font-size:.82rem}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  border:1px solid rgba(201,162,39,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:var(--gold-soft);border:1px solid rgba(201,162,39,.5);cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;transition:all .28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#2c3358;transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1;max-width:620px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hall-grid{grid-template-columns:repeat(2,1fr)}
+  .member{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#1b1f3b;
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    display:none;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .nav .cta{margin-left:0;text-align:center;margin-top:.4rem}
+  .grid-3{grid-template-columns:1fr}
+  .hall-grid{grid-template-columns:1fr}
+  .film-list{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.1rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{max-width:none;margin-left:0;flex:1 1 100%}
+}
+@media (max-width:480px){
+  .film img{width:82px;flex-basis:82px}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.96rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="帝都影院首页">
+      <span class="dot">帝</span>
+      <span>帝都影院<small>DIDU CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#highlights">影院特色</a>
+      <a href="#schedule">今日排片</a>
+      <a href="#halls">影厅矩阵</a>
+      <a href="#guide">观影指南</a>
+      <a href="#member">会员服务</a>
+      <a class="cta" href="#schedule">查看场次</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">北京多厅影城 · 激光放映</span>
+        <h1>帝都影院，让每一帧画面<em>都值得坐到最后一排之前</em></h1>
+        <p class="lead">帝都影院在北京核心商圈与社区并行布局，配备激光IMAX厅、杜比全景声厅与高帧率巨幕厅。我们相信观影体验由银幕之外的一切共同构成：座椅间距、音响调校、放映亮度与散场动线，缺一不可。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">今日排片</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>北京影城点位</span></div>
+          <div><strong>96</strong><span>银幕总数</span></div>
+          <div><strong>4K</strong><span>激光放映标配</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=70" alt="帝都影院激光IMAX影厅内部，弧形银幕与阶梯式座椅清晰可见" loading="lazy" width="1100" height="825">
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">WHY DIDU</div>
+        <h2>为什么影迷愿意专程来帝都影院</h2>
+        <p>从放映设备到座椅倾斜角，帝都影院用可验证的硬件参数与稳定的服务质量，回应观众对“看得清、听得真、坐得久”的基本要求。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">激</div>
+          <h3>激光放映，亮度稳定</h3>
+          <p>全厅采用激光光源放映机，2D亮度可达14FL以上，3D亮度维持在7FL区间，暗部层次明显优于传统氙灯，长时间观看不易视觉疲劳。</p>
+        </article>
+        <article class="card">
+          <div class="icon">声</div>
+          <h3>杜比全景声沉浸</h3>
+          <p>顶置与环绕扬声器组成三维声场，经专业团队定期校准。动作片的方向感、文艺片的细微环境音，都能被准确还原到座位位置。</p>
+        </article>
+        <article class="card">
+          <div class="icon">座</div>
+          <h3>宽排距与记忆棉座椅</h3>
+          <p>多数影厅排距达到1.25米以上，配合记忆棉坐垫与加高靠背，大码观众也能舒适落座。中央扶手可独立抬起，方便放置饮品。</p>
+        </article>
+        <article class="card">
+          <div class="icon">排</div>
+          <h3>实时排片与选座</h3>
+          <p>排片数据每15分钟同步一次，支持按影片、影厅、时段筛选。映前5分钟停止线上选座，保留现场余票窗口，避免座位浪费。</p>
+        </article>
+        <article class="card">
+          <div class="icon">会</div>
+          <h3>会员积分与复购权益</h3>
+          <p>观影即累积积分，可兑换爆米花套餐、周边衍生品与优先购票资格。会员生日当月享有指定影片特惠场，权益清晰透明。</p>
+        </article>
+        <article class="card">
+          <div class="icon">达</div>
+          <h3>商圈与地铁双覆盖</h3>
+          <p>帝都影院多数点位紧邻地铁站出口，步行不超过8分钟。散场后接驳夜间公交，末场电影不再成为回家难题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">TODAY'S SHOWTIMES</div>
+        <h2>今日排片与关键词筛选</h2>
+        <p>以下为帝都影院主要影城的当日场次示例，可按类型筛选或输入片名检索，结果即时刷新。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索影片</span>
+          <input type="search" id="filmSearch" placeholder="输入片名，如「星海遗航」" aria-label="搜索影片名称">
+          <button class="s-btn" type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="film-list" id="filmList">
+        <article class="film" data-type="科幻" data-name="星海遗航">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=300&q=70" alt="科幻电影《星海遗航》海报：星际飞船穿越蓝色星云" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>星海遗航</h3>
+            <div class="tags"><span class="tag gold">激光IMAX</span><span class="tag">科幻</span><span class="tag">2D/3D</span></div>
+            <p>一场跨越十二光年的返航任务，用极简配乐与长镜头构建孤独感。</p>
+            <div class="times"><span>10:20 IMAX</span><span>13:45 IMAX</span><span>19:30 巨幕</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情" data-name="南锣慢车">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=300&q=70" alt="剧情电影《南锣慢车》海报：胡同口停靠的有轨电车" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>南锣慢车</h3>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">杜比全景声</span></div>
+            <p>两代售票员与一条即将停运的线路，讲城市记忆如何被保存。</p>
+            <div class="times"><span>09:50 2号厅</span><span>15:10 全景声</span><span>20:40 全景声</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="动画" data-name="纸月亮工坊">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=70" alt="动画电影《纸月亮工坊》海报：手绘风格的发条月亮与齿轮" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>纸月亮工坊</h3>
+            <div class="tags"><span class="tag">动画</span><span class="tag gold">亲子推荐</span></div>
+            <p>定格动画与手绘结合，讲述修理工少年让月亮重新升起的夜晚。</p>
+            <div class="times"><span>11:00 3号厅</span><span>14:20 3号厅</span><span>17:30 巨幕</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="悬疑" data-name="第七排空座">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=70" alt="悬疑电影《第七排空座》海报：暗红色影院座椅与一束顶光" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>第七排空座</h3>
+            <div class="tags"><span class="tag">悬疑</span><span class="tag gold">高帧率</span></div>
+            <p>影厅每晚固定空出一个座位，直到有人坐了下去。</p>
+            <div class="times"><span>16:05 1号厅</span><span>18:50 全景声</span><span>21:25 IMAX</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="科幻" data-name="零号放映室">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=70" alt="科幻电影《零号放映室》海报：胶片放映机投射出冷色光束" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>零号放映室</h3>
+            <div class="tags"><span class="tag">科幻</span><span class="tag">杜比全景声</span></div>
+            <p>一台老放映机修复了失落的影像，也牵出都市里的旧约定。</p>
+            <div class="times"><span>10:40 2号厅</span><span>13:15 全景声</span><span>20:00 巨幕</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情" data-name="一城两感">
+          <img src="https://images.unsplash.com/photo-1440985891-d9b5f47eea4e?auto=format&fit=crop&w=300&q=70" alt="剧情电影《一城两感》海报：黄昏时分的城市天际线" loading="lazy" width="300" height="450">
+          <div class="meta">
+            <h3>一城两感</h3>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">2D</span></div>
+            <p>同一座城市，两条时间线，两组陌生人擦肩而过的假期。</p>
+            <div class="times"><span>12:10 4号厅</span><span>15:45 4号厅</span><span>19:55 2号厅</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的影片，试试「星海」或「动画」等其他关键词。</div>
+    </div>
+  </section>
+
+  <section id="halls" class="halls">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">HALL MATRIX</div>
+        <h2>帝都影院影厅矩阵</h2>
+        <p>不同片源适配不同影厅，选对厅比选对场次更能决定观影感受。以下影厅均支持在线选座，点击收藏可加入个人常用列表。</p>
+      </div>
+      <div class="hall-grid">
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=760&q=70" alt="帝都影院激光IMAX厅，弧形巨幕占据整面墙" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>激光IMAX厅</h3>
+            <p>23米宽弧形银幕，1.43:1画幅可扩展，适合科幻与动作大片。低频下沉干净，瞬态响应快。</p>
+            <button class="fav" type="button" data-hall="激光IMAX厅">收藏影厅</button>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=760&q=70" alt="帝都影院杜比全景声厅，顶置扬声器阵列" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>杜比全景声厅</h3>
+            <p>64声道三维声场，适合音乐片、悬疑片与需要空间感的文艺作品。</p>
+            <button class="fav" type="button" data-hall="杜比全景声厅">收藏影厅</button>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=760&q=70" alt="帝都影院高帧率巨幕厅，阶梯座椅排列整齐" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>高帧率巨幕厅</h3>
+            <p>支持120帧放映，画面运动轨迹连续。前排视野经过角度优化，不易产生眩晕。</p>
+            <button class="fav" type="button" data-hall="高帧率巨幕厅">收藏影厅</button>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=760&q=70" alt="帝都影院亲子影厅，缓坡通道与柔和顶灯" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>亲子友好厅</h3>
+            <p>缓坡通道方便推车通行，音量峰值受控，场灯在安全值内保留微亮，适合动画片与家庭观影。</p>
+            <button class="fav" type="button" data-hall="亲子友好厅">收藏影厅</button>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=760&q=70" alt="帝都影院艺术影厅，小规模座位与木质墙面" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>艺术放映厅</h3>
+            <p>120座小体量空间，经常安排修复版经典与独立导演作品，映后交流活动频次较高。</p>
+            <button class="fav" type="button" data-hall="艺术放映厅">收藏影厅</button>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&w=760&q=70" alt="帝都影院情侣沙发厅，双人宽座与独立小桌" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>双人沙发厅</h3>
+            <p>座位间距进一步加大，配可调小桌与共享加热杯托，适合约会与长片观影。</p>
+            <button class="fav" type="button" data-hall="双人沙发厅">收藏影厅</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">CINEMA GUIDE</div>
+        <h2>观影指南与常见问题</h2>
+        <p>把第一次来帝都影院的疑问一次讲清楚，点击条目即可展开查看。</p>
+      </div>
+      <div class="acc open">
+        <button type="button" aria-expanded="true">第一次来帝都影院，如何快速找到合适的影厅？<span class="arrow">+</span></button>
+        <div class="panel"><p>建议先看影片的画幅与类型：IMAX画幅的科幻片优先选激光IMAX厅；以配乐和对白见长的剧情片适合杜比全景声厅；动作密集且高帧率拍摄的影片可在高帧率巨幕厅获得更顺畅的运动观感；带孩子观影请选择亲子友好厅。</p></div>
+      </div>
+      <div class="acc">
+        <button type="button" aria-expanded="false">线上选座后，能否临时改到其他场次？<span class="arrow">+</span></button>
+        <div class="panel"><p>开映前30分钟可申请一次免费改签，改签仅限同日同影城的其他场次；已取票的订单需到服务台办理。会员用户的改签窗口可延长至开映前15分钟。</p></div>
+      </div>
+      <div class="acc">
+        <button type="button" aria-expanded="false">影院停车与散场交通如何安排？<span class="arrow">+</span></button>
+        <div class="panel"><p>帝都影院各点位均与周边停车场达成观影优惠合作，凭当日票根可享3小时减免；末场散场后，门口设有夜间接驳站点，班次间隔约20分钟，覆盖主要地铁换乘站方向。</p></div>
+      </div>
+      <div class="acc">
+        <button type="button" aria-expanded="false">3D眼镜与特殊场次的注意事项？<span class="arrow">+</span></button>
+        <div class="panel"><p>激光IMAX厅提供夹片式与儿童尺寸3D眼镜，需在检票口领取并在出口归还。部分高帧率场次建议选择中后排，视野完整且更不易疲劳。孕妇与晕动敏感观众可提前向工作人员告知，安排更舒适的位置。</p></div>
+      </div>
+      <div class="acc">
+        <button type="button" aria-expanded="false">会员积分怎么累积与使用？<span class="arrow">+</span></button>
+        <div class="panel"><p>每张影票按票面金额累积积分，1元计1分，积分可用于兑换卖品套餐与衍生品。积分有效期为12个月，会员生日当月可兑换一张指定场次的观影券。积分明细可在会员中心实时查询。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="member">
+    <div class="wrap">
+      <div class="member">
+        <div>
+          <h2>加入帝都影院会员计划</h2>
+          <p>会员可享优先购票、积分兑换、生日特惠与专属观影活动。留下一份偏好，我们会为你推送更贴合口味的排片提醒。</p>
+          <div class="likes">
+            <button class="like-btn" id="likeBtn" type="button" aria-pressed="false">♥ 喜欢这个影城 <span id="likeCount">1286</span></button>
+            <button class="copy-btn" id="copyBtn" type="button">复制本页链接</button>
+            <button class="copy-btn" id="shareBtn" type="button">分享给影友</button>
+          </div>
+        </div>
+        <div class="member-visual">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=760&q=70" alt="帝都影院会员休息区，暖色灯光与自助取票机" loading="lazy" width="760" height="570">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>帝都影院</h3>
+        <p>北京多厅影城品牌，以激光放映、三维声场与稳定服务为核心，服务城市观影人群。营业时间通常为09:30至次日00:30，节假日适当延长。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#highlights">影院特色</a></li>
+          <li><a href="#schedule">今日排片</a></li>
+          <li><a href="#halls">影厅矩阵</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul class="footer-list">
+          <li>团体包场预约</li>
+          <li>影厅广告投放</li>
+          <li>会员权益说明</li>
+          <li>无障碍观影咨询</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul class="footer-list">
+          <li>服务热线：010-8000-0000</li>
+          <li>会员邮箱：club@didu-cinema.example</li>
+          <li>地址：北京市朝阳区光影路18号</li>
+          <li>更新日期：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝都影院 · 保留所有权利</span>
+      <span>本站排片与场次信息以影院现场公布为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Cinema",
+  "name":"帝都影院",
+  "description":"帝都影院是北京多厅影城品牌，提供激光IMAX、杜比全景声与高帧率巨幕观影服务。",
+  "url":"https://www.didu-cinema.example/",
+  "telephone":"010-8000-0000",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"光影路18号",
+    "addressLocality":"北京市",
+    "addressRegion":"朝阳区",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 09:30-00:30",
+  "priceRange":"¥¥",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"1286"},
+  "geo":{"@type":"GeoCoordinates","latitude":39.9219,"longitude":116.4437}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 影片筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim();
+    var visible = 0;
+    films.forEach(function(f){
+      var typeOk = activeFilter === 'all' || f.dataset.type === activeFilter;
+      var nameOk = !kw || f.dataset.name.indexOf(kw) > -1 || f.querySelector('h3').textContent.indexOf(kw) > -1;
+      var show = typeOk && nameOk;
+      f.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按「' + kw + '」筛选场次' : '已显示全部影片');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 收藏影厅 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏影厅';
+      showToast(on ? '已收藏「' + btn.dataset.hall + '」' : '已取消收藏「' + btn.dataset.hall + '」');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '感谢喜欢帝都影院' : '已取消点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给影友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享口令：帝都影院·今日排片已更新，邀你一起看');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var acc = btn.parentElement;
+      var open = acc.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
